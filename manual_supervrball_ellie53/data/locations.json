@@ -169,7 +169,10 @@
         {
             "name": "Kula Cruise - Pack Complete",
             "category": ["Completions"],
-            "region": "Space"
+            "region": "Space",
+            "place_item": [
+                "Level Pack Completion"
+            ]
         },
         {
             "name": "Night 1 - Golden Melon On Right Path",
@@ -1074,22 +1077,26 @@
         {
             "name": "Desert 2 - Secret Melon #1 On Boxes At Start",
             "category": ["Desert", "Secret Melons"],
-            "region": "Desert"
+            "region": "Desert",
+            "requires": "|Jump|"
         },
         {
             "name": "Desert 2 - Secret Melon #2 On Boxes At Start",
             "category": ["Desert", "Secret Melons"],
-            "region": "Desert"
+            "region": "Desert",
+            "requires": "|Jump|"
         },
         {
             "name": "Desert 2 - Secret Melon #3 On Boxes At Start",
             "category": ["Desert", "Secret Melons"],
-            "region": "Desert"
+            "region": "Desert",
+            "requires": "|Jump|"
         },
         {
             "name": "Desert 2 - Secret Melon #4 On Boxes At Start",
             "category": ["Desert", "Secret Melons"],
-            "region": "Desert"
+            "region": "Desert",
+            "requires": "|Jump|"
         },
         {
             "name": "Desert 2 - Secret Melon #5 Behind Boxes Near Goal",
@@ -1564,7 +1571,10 @@
         {
             "name": "Twilight Tour - Pack Complete",
             "category": ["Completions"],
-            "region": "Desert"
+            "region": "Desert",
+            "place_item": [
+                "Level Pack Completion"
+            ]
         },
         {
             "name": "Castle 1 - Secret Melon #1 To Left Of Wall",
@@ -2638,7 +2648,10 @@
             "name": "Spring King - Pack Complete",
             "category": ["Completions"],
             "region": "Swamp",
-            "requires": "|Progressive Spring King:3|"
+            "requires": "|Progressive Spring King:3|",
+            "place_item": [
+                "Level Pack Completion"
+            ]
         },
         {
             "name": "PC 1 - Golden Melon #1 To Left Of First Fan",
@@ -3952,7 +3965,10 @@
             "name": "Digital Dilemma - Pack Complete",
             "category": ["Completions"],
             "region": "Glitch",
-            "requires": "|Progressive Digital Dilemma:3|"
+            "requires": "|Progressive Digital Dilemma:3|",
+            "place_item": [
+                "Level Pack Completion"
+            ]
         },
         {
             "name": "Island 1R - Level Complete",
@@ -4132,7 +4148,10 @@
             "name": "Kula Cruise (Reverse) - Pack Complete",
             "category": ["Completions", "Reverse Levels"],
             "region": "Island (Reverse)",
-            "requires": "|Progressive Kula Cruise (Reverse):3|"
+            "requires": "|Progressive Kula Cruise (Reverse):3|",
+            "place_item": [
+                "Level Pack Completion"
+            ]
         },
         {
             "name": "Night 1R - Golden Melon On Right Path",
@@ -4990,25 +5009,25 @@
             "name": "Desert 2R - Secret Melon #1 On Boxes At Start",
             "category": ["Desert (Reverse)", "Reverse Levels", "Secret Melons"],
             "region": "Desert (Reverse)",
-            "requires": "|Progressive Twilight Tour (Reverse)|"
+            "requires": "|Progressive Twilight Tour (Reverse)| AND |Jump|"
         },
         {
             "name": "Desert 2R - Secret Melon #2 On Boxes At Start",
             "category": ["Desert (Reverse)", "Reverse Levels", "Secret Melons"],
             "region": "Desert (Reverse)",
-            "requires": "|Progressive Twilight Tour (Reverse)|"
+            "requires": "|Progressive Twilight Tour (Reverse)| AND |Jump|"
         },
         {
             "name": "Desert 2R - Secret Melon #3 On Boxes At Start",
             "category": ["Desert (Reverse)", "Reverse Levels", "Secret Melons"],
             "region": "Desert (Reverse)",
-            "requires": "|Progressive Twilight Tour (Reverse)|"
+            "requires": "|Progressive Twilight Tour (Reverse)| AND |Jump|"
         },
         {
             "name": "Desert 2R - Secret Melon #4 On Boxes At Start",
             "category": ["Desert (Reverse)", "Reverse Levels", "Secret Melons"],
             "region": "Desert (Reverse)",
-            "requires": "|Progressive Twilight Tour (Reverse)|"
+            "requires": "|Progressive Twilight Tour (Reverse)| AND |Jump|"
         },
         {
             "name": "Desert 2R - Secret Melon #5 Behind Boxes Near Goal",
@@ -5440,7 +5459,10 @@
             "name": "Twilight Tour (Reverse) - Pack Complete",
             "category": ["Completions", "Reverse Levels"],
             "region": "Night (Reverse)",
-            "requires": "|Progressive Twilight Tour (Reverse):3|"
+            "requires": "|Progressive Twilight Tour (Reverse):3|",
+            "place_item": [
+                "Level Pack Completion"
+            ]
         },
         {
             "name": "Castle 1R - Secret Melon #1 To Left Of Wall",
@@ -6370,7 +6392,10 @@
             "name": "Spring King (Reverse) - Pack Complete",
             "category": ["Completions", "Reverse Levels"],
             "region": "Castle (Reverse)",
-            "requires": "|Progressive Spring King (Reverse):3|"
+            "requires": "|Progressive Spring King (Reverse):3|",
+            "place_item": [
+                "Level Pack Completion"
+            ]
         },
         {
             "name": "PC 1R - Golden Melon #1 To Left Of First Fan",
@@ -7588,7 +7613,10 @@
             "name": "Digital Dilemma (Reverse) - Pack Complete",
             "category": ["Completions", "Reverse Levels"],
             "region": "PC (Reverse)",
-            "requires": "|Progressive Digital Dilemma (Reverse):3|"
+            "requires": "|Progressive Digital Dilemma (Reverse):3|",
+            "place_item": [
+                "Level Pack Completion"
+            ]
         },
         {
             "name": "Community Level 1 - Level Complete",
@@ -7774,7 +7802,10 @@
             "name": "Community Levels - Pack Complete",
             "category": ["Completions"],
             "region": "Community Levels",
-            "requires": "|Progressive Community Levels:3|"
+            "requires": "|Progressive Community Levels:3|",
+            "place_item": [
+                "Level Pack Completion"
+            ]
         },
         {
             "name": "Game Completed",
