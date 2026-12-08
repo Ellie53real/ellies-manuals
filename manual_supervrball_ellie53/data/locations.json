@@ -2711,7 +2711,7 @@
             "name": "PC 2 - Golden Melon #4 On Cables",
             "category": ["PC", "Golden Melons"],
             "region": "PC",
-            "requires": "|Progressive Digital Dilemma|"
+            "requires": "|Progressive Digital Dilemma| AND |Jump|"
         },
         {
             "name": "PC 2 - Level Complete",
