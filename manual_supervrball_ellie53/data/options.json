@@ -50,6 +50,25 @@
             "allow_custom_value": false,
             "group": "Game Options"
         },
+        "move_shuffle":{
+            "description": [
+                "Shuffle the ability to move backwards and sideways into the item pool.",
+                "NOTE: This will not affect Jump. This will always be shuffled into the item pool."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "display_name": "Move Shuffle",
+            "group": "Logic Options"
+        },
+        "include_secret_melons":{
+            "description": [
+                "Whether or not to include checks for collecting Secret Melons."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "display_name": "Include Secret Melons",
+            "group": "Game Options"
+        },
         "include_reverse_levels":{
             "description": [
                 "Whether or not to include checks for the Reversed versions of each level.",

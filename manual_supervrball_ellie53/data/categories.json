@@ -23,5 +23,9 @@
     "Mega Melons": {
         "hidden": true,
         "yaml_option": ["include_mega_melons"]
+    },
+    "Shuffled Movement": {
+        "hidden": true,
+        "yaml_option": ["move_shuffle"]
     }
 }

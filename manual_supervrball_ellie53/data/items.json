@@ -11,16 +11,18 @@
         {
             "name": "Sideways Movement",
             "category": [
-                "Movement"
+                "Movement",
+                "Shuffled Movement"
             ],
-            "useful": true
+            "progression": true
         },
         {
             "name": "Backwards Movement",
             "category": [
-                "Movement"
+                "Movement",
+                "Shuffled Movement"
             ],
-            "useful": true
+            "progression": true
         },
         {
             "name": "Auto Brake",
