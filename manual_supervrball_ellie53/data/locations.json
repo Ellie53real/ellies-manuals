@@ -6926,12 +6926,6 @@
             "requires": "|Progressive Digital Dilemma (Reverse):2|"
         },
         {
-            "name": "Retro 4R - Golden Melon In Front Of Goal Post",
-            "category": ["Retro (Reverse)", "Reverse Levels", "Golden Melons"],
-            "region": "Retro (Reverse)",
-            "requires": "|Progressive Digital Dilemma (Reverse):2|"
-        },
-        {
             "name": "Retro 4R - Level Complete",
             "category": ["Retro (Reverse)", "Reverse Levels"],
             "region": "Retro (Reverse)",
