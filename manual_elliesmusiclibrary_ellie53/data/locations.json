@@ -1502,6 +1502,42 @@
             "requires": "|Wham! - Last Christmas|"
         },
         {
+            "name": "Jamie Paige feat. ANRI - papergirl",
+            "category": ["Jamie Paige - c-sides"],
+            "region": "Jamie Paige - c-sides",
+            "requires": "|Jamie Paige feat. ANRI - papergirl|"
+        },
+        {
+            "name": "Jamie Paige feat. Yi Xi - little anger",
+            "category": ["Jamie Paige - c-sides"],
+            "region": "Jamie Paige - c-sides",
+            "requires": "|Jamie Paige feat. Yi Xi - little anger|"
+        },
+        {
+            "name": "Jamie Paige feat. Eleanor Forte & ANRI - ringtone",
+            "category": ["Jamie Paige - c-sides"],
+            "region": "Jamie Paige - c-sides",
+            "requires": "|Jamie Paige feat. Eleanor Forte & ANRI - ringtone|"
+        },
+        {
+            "name": "Jamie Paige feat. NYL, SOLARIA, SAROS, & ASTERIAN - one small moment of silence",
+            "category": ["Jamie Paige - c-sides"],
+            "region": "Jamie Paige - c-sides",
+            "requires": "|Jamie Paige feat. NYL, SOLARIA, SAROS, & ASTERIAN - one small moment of silence|"
+        },
+        {
+            "name": "Jamie Paige feat. Kasane Teto - some more of that song",
+            "category": ["Jamie Paige - c-sides"],
+            "region": "Jamie Paige - c-sides",
+            "requires": "|Jamie Paige feat. Kasane Teto - some more of that song|"
+        },
+        {
+            "name": "Album Complete: Jamie Paige - c-sides",
+            "category": ["Album Completion"],
+            "region": "Jamie Paige - c-sides",
+            "requires": "|@Jamie Paige - c-sides:100%|"
+        },
+        {
             "name": "Goal Percentage Achieved!",
             "category": ["Victory"],
             "region": "Victory",

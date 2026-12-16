@@ -1,7 +1,7 @@
 {
     "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
     "Album Selection":{
-        "connects_to": ["Bruno Mars - Unorthodox Jukebox", "C418 - Minecraft - Volume Beta (Disc 1)", "C418 - Minecraft - Volume Beta (Disc 2)", "Chappell Roan - The Rise and Fall of a Midwest Princess", "Daft Punk - Homework", "Daft Punk - Discovery", "Daft Punk - Daft Club", "Daft Punk - Human After All", "Katy Perry - Teenage Dream", "Katy Perry - Prism", "Michael Jackson - Thriller", "Olly Murs - Right Place Right Time", "Robbie Williams - Escapology", "The Weeknd - After Hours", "Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)", "vimae - watercolor", "vimae - nightlight", "WALK THE MOON - Talking Is Hard (Expanded Edition)", "Singles", "Victory"],
+        "connects_to": ["Bruno Mars - Unorthodox Jukebox", "C418 - Minecraft - Volume Beta (Disc 1)", "C418 - Minecraft - Volume Beta (Disc 2)", "Chappell Roan - The Rise and Fall of a Midwest Princess", "Daft Punk - Homework", "Daft Punk - Discovery", "Daft Punk - Daft Club", "Daft Punk - Human After All", "Katy Perry - Teenage Dream", "Katy Perry - Prism", "Michael Jackson - Thriller", "Olly Murs - Right Place Right Time", "Robbie Williams - Escapology", "The Weeknd - After Hours", "Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)", "vimae - watercolor", "vimae - nightlight", "WALK THE MOON - Talking Is Hard (Expanded Edition)", "Singles", "Victory", "Jamie Paige - c-sides"],
         "starting": true
     },
     "Bruno Mars - Unorthodox Jukebox": {
@@ -19,6 +19,8 @@
     "Daft Punk - Daft Club": {
     },
     "Daft Punk - Human After All": {
+    },
+    "Jamie Paige - c-sides": {
     },
     "Katy Perry - Teenage Dream": {
     },
