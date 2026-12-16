@@ -1,0 +1,17 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
+  "game": "ElliesMusicLibrary",
+  "creator": "Ellie53",
+  "filler_item_name": "Catgirl Plushie",
+  "starting_items": [
+    {
+      "item_categories": [
+        "Songs"
+      ],
+      "random": 3
+    }
+  ],
+  "death_link": false,
+  "starting_index": 1,
+  "unused_goals_are_locations": false
+}

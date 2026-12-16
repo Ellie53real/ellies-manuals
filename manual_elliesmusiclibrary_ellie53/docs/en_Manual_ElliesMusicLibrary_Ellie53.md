@@ -1,0 +1,2 @@
+# Ellie's Music Library
+This is literally just an apworld for my personal music library. It includes every release that I own on CD, plus a few that I own digitally via Bandcamp. I'm only putting it on here so that it has a stable link.

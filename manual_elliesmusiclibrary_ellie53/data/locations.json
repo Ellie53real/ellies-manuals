@@ -1,0 +1,1513 @@
+{
+	"$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+    "data": [
+        {
+            "name": "Bruno Mars - Young Girls",
+            "category": ["Bruno Mars - Unorthodox Jukebox"],
+            "region": "Bruno Mars - Unorthodox Jukebox",
+            "requires": "|Bruno Mars - Young Girls|"
+        },
+        {
+            "name": "Bruno Mars - Locked Out Of Heaven",
+            "category": ["Bruno Mars - Unorthodox Jukebox"],
+            "region": "Bruno Mars - Unorthodox Jukebox",
+            "requires": "|Bruno Mars - Locked Out Of Heaven|"
+        },
+        {
+            "name": "Bruno Mars - Gorilla",
+            "category": ["Bruno Mars - Unorthodox Jukebox"],
+            "region": "Bruno Mars - Unorthodox Jukebox",
+            "requires": "|Bruno Mars - Gorilla|"
+        },
+        {
+            "name": "Bruno Mars - Moonshine",
+            "category": ["Bruno Mars - Unorthodox Jukebox"],
+            "region": "Bruno Mars - Unorthodox Jukebox",
+            "requires": "|Bruno Mars - Moonshine|"
+        },
+        {
+            "name": "Bruno Mars - When I Was Your Man",
+            "category": ["Bruno Mars - Unorthodox Jukebox"],
+            "region": "Bruno Mars - Unorthodox Jukebox",
+            "requires": "|Bruno Mars - When I Was Your Man|"
+        },
+        {
+            "name": "Bruno Mars - Natalie",
+            "category": ["Bruno Mars - Unorthodox Jukebox"],
+            "region": "Bruno Mars - Unorthodox Jukebox",
+            "requires": "|Bruno Mars - Natalie|"
+        },
+        {
+            "name": "Bruno Mars - Show Me",
+            "category": ["Bruno Mars - Unorthodox Jukebox"],
+            "region": "Bruno Mars - Unorthodox Jukebox",
+            "requires": "|Bruno Mars - Show Me|"
+        },
+        {
+            "name": "Bruno Mars - Money Make Her Smile",
+            "category": ["Bruno Mars - Unorthodox Jukebox"],
+            "region": "Bruno Mars - Unorthodox Jukebox",
+            "requires": "|Bruno Mars - Money Make Her Smile|"
+        },
+        {
+            "name": "Bruno Mars - If I Knew",
+            "category": ["Bruno Mars - Unorthodox Jukebox"],
+            "region": "Bruno Mars - Unorthodox Jukebox",
+            "requires": "|Bruno Mars - If I Knew|"
+        },
+        {
+            "name": "Bruno Mars, Esperanza Spalding - Old & Crazy",
+            "category": ["Bruno Mars - Unorthodox Jukebox"],
+            "region": "Bruno Mars - Unorthodox Jukebox",
+            "requires": "|Bruno Mars, Esperanza Spalding - Old & Crazy|"
+        },
+        {
+            "name": "Bruno Mars - Young Girls (Demo)",
+            "category": ["Bruno Mars - Unorthodox Jukebox"],
+            "region": "Bruno Mars - Unorthodox Jukebox",
+            "requires": "|Bruno Mars - Young Girls (Demo)|"
+        },
+        {
+            "name": "Bruno Mars - Moonshine (The Futuristics Remix)",
+            "category": ["Bruno Mars - Unorthodox Jukebox"],
+            "region": "Bruno Mars - Unorthodox Jukebox",
+            "requires": "|Bruno Mars - Moonshine (The Futuristics Remix)|"
+        },
+        {
+            "name": "Bruno Mars - Locked Out Of Heaven (Major Lazer Remix)",
+            "category": ["Bruno Mars - Unorthodox Jukebox"],
+            "region": "Bruno Mars - Unorthodox Jukebox",
+            "requires": "|Bruno Mars - Locked Out Of Heaven (Major Lazer Remix)|"
+        },
+        {
+            "name": "Album Complete: Bruno Mars - Unorthodox Jukebox",
+            "category": ["Album Completion"],
+            "region": "Bruno Mars - Unorthodox Jukebox",
+            "requires": "|@Bruno Mars - Unorthodox Jukebox:100%|"
+        },
+        {
+            "name": "C418 - Ki",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 1)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 1)",
+            "requires": "|C418 - Ki|"
+        },
+        {
+            "name": "C418 - Alpha",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 1)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 1)",
+            "requires": "|C418 - Alpha|"
+        },
+        {
+            "name": "C418 - Dead Voxel",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 1)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 1)",
+            "requires": "|C418 - Dead Voxel|"
+        },
+        {
+            "name": "C418 - Blind Spots",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 1)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 1)",
+            "requires": "|C418 - Blind Spots|"
+        },
+        {
+            "name": "C418 - Flake",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 1)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 1)",
+            "requires": "|C418 - Flake|"
+        },
+        {
+            "name": "C418 - Moog City 2",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 1)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 1)",
+            "requires": "|C418 - Moog City 2|"
+        },
+        {
+            "name": "C418 - Concrete Halls",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 1)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 1)",
+            "requires": "|C418 - Concrete Halls|"
+        },
+        {
+            "name": "C418 - Biome Fest",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 1)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 1)",
+            "requires": "|C418 - Biome Fest|"
+        },
+        {
+            "name": "C418 - Mutation",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 1)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 1)",
+            "requires": "|C418 - Mutation|"
+        },
+        {
+            "name": "C418 - Haunt Muskie",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 1)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 1)",
+            "requires": "|C418 - Haunt Muskie|"
+        },
+        {
+            "name": "C418 - Warmth",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 1)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 1)",
+            "requires": "|C418 - Warmth|"
+        },
+        {
+            "name": "C418 - Floating Trees",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 1)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 1)",
+            "requires": "|C418 - Floating Trees|"
+        },
+        {
+            "name": "C418 - Aria Math",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 1)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 1)",
+            "requires": "|C418 - Aria Math|"
+        },
+        {
+            "name": "C418 - Kyoto",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 1)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 1)",
+            "requires": "|C418 - Kyoto|"
+        },
+        {
+            "name": "C418 - Ballad of the Cats",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 1)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 1)",
+            "requires": "|C418 - Ballad of the Cats|"
+        },
+        {
+            "name": "C418 - Taswell",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 2)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 2)",
+            "requires": "|C418 - Taswell|"
+        },
+        {
+            "name": "C418 - Beginning 2",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 2)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 2)",
+            "requires": "|C418 - Beginning 2|"
+        },
+        {
+            "name": "C418 - Dreiton",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 2)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 2)",
+            "requires": "|C418 - Dreiton|"
+        },
+        {
+            "name": "C418 - The End",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 2)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 2)",
+            "requires": "|C418 - The End|"
+        },
+        {
+            "name": "C418 - Chirp",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 2)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 2)",
+            "requires": "|C418 - Chirp|"
+        },
+        {
+            "name": "C418 - Wait",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 2)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 2)",
+            "requires": "|C418 - Wait|"
+        },
+        {
+            "name": "C418 - Mellohi",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 2)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 2)",
+            "requires": "|C418 - Mellohi|"
+        },
+        {
+            "name": "C418 - Stal",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 2)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 2)",
+            "requires": "|C418 - Stal|"
+        },
+        {
+            "name": "C418 - Strad",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 2)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 2)",
+            "requires": "|C418 - Strad|"
+        },
+        {
+            "name": "C418 - Eleven",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 2)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 2)",
+            "requires": "|C418 - Eleven|"
+        },
+        {
+            "name": "C418 - Ward",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 2)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 2)",
+            "requires": "|C418 - Ward|"
+        },
+        {
+            "name": "C418 - Mall",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 2)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 2)",
+            "requires": "|C418 - Mall|"
+        },
+        {
+            "name": "C418 - Blocks",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 2)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 2)",
+            "requires": "|C418 - Blocks|"
+        },
+        {
+            "name": "C418 - Far",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 2)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 2)",
+            "requires": "|C418 - Far|"
+        },
+        {
+            "name": "C418 - Intro",
+            "category": ["C418 - Minecraft - Volume Beta (Disc 2)"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 2)",
+            "requires": "|C418 - Intro|"
+        },
+        {
+            "name": "Album Complete: C418 - Minecraft - Volume Beta",
+            "category": ["Album Completion"],
+            "region": "C418 - Minecraft - Volume Beta (Disc 2)",
+            "requires": "|@C418 - Minecraft - Volume Beta (Disc 1):100%| AND |@C418 - Minecraft - Volume Beta (Disc 2):100%|"
+        },
+        {
+            "name": "Chappell Roan - Femininomenon",
+            "category": ["Chappell Roan - The Rise and Fall of a Midwest Princess"],
+            "region": "Chappell Roan - The Rise and Fall of a Midwest Princess",
+            "requires": "|Chappell Roan - Femininomenon|"
+        },
+        {
+            "name": "Chappell Roan - Red Wine Supernova",
+            "category": ["Chappell Roan - The Rise and Fall of a Midwest Princess"],
+            "region": "Chappell Roan - The Rise and Fall of a Midwest Princess",
+            "requires": "|Chappell Roan - Red Wine Supernova|"
+        },
+        {
+            "name": "Chappell Roan - After Midnight",
+            "category": ["Chappell Roan - The Rise and Fall of a Midwest Princess"],
+            "region": "Chappell Roan - The Rise and Fall of a Midwest Princess",
+            "requires": "|Chappell Roan - After Midnight|"
+        },
+        {
+            "name": "Chappell Roan - Coffee",
+            "category": ["Chappell Roan - The Rise and Fall of a Midwest Princess"],
+            "region": "Chappell Roan - The Rise and Fall of a Midwest Princess",
+            "requires": "|Chappell Roan - Coffee|"
+        },
+        {
+            "name": "Chappell Roan - Casual",
+            "category": ["Chappell Roan - The Rise and Fall of a Midwest Princess"],
+            "region": "Chappell Roan - The Rise and Fall of a Midwest Princess",
+            "requires": "|Chappell Roan - Casual|"
+        },
+        {
+            "name": "Chappell Roan - Super Graphic Ultra Modern Girl",
+            "category": ["Chappell Roan - The Rise and Fall of a Midwest Princess"],
+            "region": "Chappell Roan - The Rise and Fall of a Midwest Princess",
+            "requires": "|Chappell Roan - Super Graphic Ultra Modern Girl|"
+        },
+        {
+            "name": "Chappell Roan - HOT TO GO!",
+            "category": ["Chappell Roan - The Rise and Fall of a Midwest Princess"],
+            "region": "Chappell Roan - The Rise and Fall of a Midwest Princess",
+            "requires": "|Chappell Roan - HOT TO GO!|"
+        },
+        {
+            "name": "Chappell Roan - My Kink Is Karma",
+            "category": ["Chappell Roan - The Rise and Fall of a Midwest Princess"],
+            "region": "Chappell Roan - The Rise and Fall of a Midwest Princess",
+            "requires": "|Chappell Roan - My Kink Is Karma|"
+        },
+        {
+            "name": "Chappell Roan - Picture You",
+            "category": ["Chappell Roan - The Rise and Fall of a Midwest Princess"],
+            "region": "Chappell Roan - The Rise and Fall of a Midwest Princess",
+            "requires": "|Chappell Roan - Picture You|"
+        },
+        {
+            "name": "Chappell Roan - Kaleidoscope",
+            "category": ["Chappell Roan - The Rise and Fall of a Midwest Princess"],
+            "region": "Chappell Roan - The Rise and Fall of a Midwest Princess",
+            "requires": "|Chappell Roan - Kaleidoscope|"
+        },
+        {
+            "name": "Chappell Roan - Pink Pony Club",
+            "category": ["Chappell Roan - The Rise and Fall of a Midwest Princess"],
+            "region": "Chappell Roan - The Rise and Fall of a Midwest Princess",
+            "requires": "|Chappell Roan - Pink Pony Club|"
+        },
+        {
+            "name": "Chappell Roan - Naked in Manhattan",
+            "category": ["Chappell Roan - The Rise and Fall of a Midwest Princess"],
+            "region": "Chappell Roan - The Rise and Fall of a Midwest Princess",
+            "requires": "|Chappell Roan - Naked in Manhattan|"
+        },
+        {
+            "name": "Chappell Roan - California",
+            "category": ["Chappell Roan - The Rise and Fall of a Midwest Princess"],
+            "region": "Chappell Roan - The Rise and Fall of a Midwest Princess",
+            "requires": "|Chappell Roan - California|"
+        },
+        {
+            "name": "Chappell Roan - Guilty Pleasure",
+            "category": ["Chappell Roan - The Rise and Fall of a Midwest Princess"],
+            "region": "Chappell Roan - The Rise and Fall of a Midwest Princess",
+            "requires": "|Chappell Roan - Guilty Pleasure|"
+        },
+        {
+            "name": "Album Complete: Chappell Roan - The Rise and Fall of a Midwest Princess",
+            "category": ["Album Completion"],
+            "region": "Chappell Roan - The Rise and Fall of a Midwest Princess",
+            "requires": "|@Chappell Roan - The Rise and Fall of a Midwest Princess:100%|"
+        },
+        {
+            "name": "Daft Punk - Daftendirekt",
+            "category": ["Daft Punk - Homework"],
+            "region": "Daft Punk - Homework",
+            "requires": "|Daft Punk - Daftendirekt|"
+        },
+        {
+            "name": "Daft Punk - WDPK 83.7 FM",
+            "category": ["Daft Punk - Homework"],
+            "region": "Daft Punk - Homework",
+            "requires": "|Daft Punk - WDPK 83.7 FM|"
+        },
+        {
+            "name": "Daft Punk - Revolution 909",
+            "category": ["Daft Punk - Homework"],
+            "region": "Daft Punk - Homework",
+            "requires": "|Daft Punk - Revolution 909|"
+        },
+        {
+            "name": "Daft Punk - Da Funk",
+            "category": ["Daft Punk - Homework"],
+            "region": "Daft Punk - Homework",
+            "requires": "|Daft Punk - Da Funk|"
+        },
+        {
+            "name": "Daft Punk - Phoenix",
+            "category": ["Daft Punk - Homework"],
+            "region": "Daft Punk - Homework",
+            "requires": "|Daft Punk - Phoenix|"
+        },
+        {
+            "name": "Daft Punk - Fresh",
+            "category": ["Daft Punk - Homework"],
+            "region": "Daft Punk - Homework",
+            "requires": "|Daft Punk - Fresh|"
+        },
+        {
+            "name": "Daft Punk - Around the World",
+            "category": ["Daft Punk - Homework"],
+            "region": "Daft Punk - Homework",
+            "requires": "|Daft Punk - Around the World|"
+        },
+        {
+            "name": "Daft Punk - Rollin' & Scratchin'",
+            "category": ["Daft Punk - Homework"],
+            "region": "Daft Punk - Homework",
+            "requires": "|Daft Punk - Rollin' & Scratchin'|"
+        },
+        {
+            "name": "Daft Punk - Teachers",
+            "category": ["Daft Punk - Homework"],
+            "region": "Daft Punk - Homework",
+            "requires": "|Daft Punk - Teachers|"
+        },
+        {
+            "name": "Daft Punk - High Fidelity",
+            "category": ["Daft Punk - Homework"],
+            "region": "Daft Punk - Homework",
+            "requires": "|Daft Punk - High Fidelity|"
+        },
+        {
+            "name": "Daft Punk - Rock'n Roll",
+            "category": ["Daft Punk - Homework"],
+            "region": "Daft Punk - Homework",
+            "requires": "|Daft Punk - Rock'n Roll|"
+        },
+        {
+            "name": "Daft Punk - Oh Yeah",
+            "category": ["Daft Punk - Homework"],
+            "region": "Daft Punk - Homework",
+            "requires": "|Daft Punk - Oh Yeah|"
+        },
+        {
+            "name": "Daft Punk - Burnin'",
+            "category": ["Daft Punk - Homework"],
+            "region": "Daft Punk - Homework",
+            "requires": "|Daft Punk - Burnin'|"
+        },
+        {
+            "name": "Daft Punk - Indo Silver Club",
+            "category": ["Daft Punk - Homework"],
+            "region": "Daft Punk - Homework",
+            "requires": "|Daft Punk - Indo Silver Club|"
+        },
+        {
+            "name": "Daft Punk - Alive",
+            "category": ["Daft Punk - Homework"],
+            "region": "Daft Punk - Homework",
+            "requires": "|Daft Punk - Alive|"
+        },
+        {
+            "name": "Daft Punk - Funk Ad",
+            "category": ["Daft Punk - Homework"],
+            "region": "Daft Punk - Homework",
+            "requires": "|Daft Punk - Funk Ad|"
+        },
+        {
+            "name": "Album Complete: Daft Punk - Homework",
+            "category": ["Album Completion"],
+            "region": "Daft Punk - Homework",
+            "requires": "|@Daft Punk - Homework:100%|"
+        },
+        {
+            "name": "Daft Punk feat. Romanthony - One More Time",
+            "category": ["Daft Punk - Discovery"],
+            "region": "Daft Punk - Discovery",
+            "requires": "|Daft Punk feat. Romanthony - One More Time|"
+        },
+        {
+            "name": "Daft Punk - Aerodynamic",
+            "category": ["Daft Punk - Discovery"],
+            "region": "Daft Punk - Discovery",
+            "requires": "|Daft Punk - Aerodynamic|"
+        },
+        {
+            "name": "Daft Punk - Digital Love",
+            "category": ["Daft Punk - Discovery"],
+            "region": "Daft Punk - Discovery",
+            "requires": "|Daft Punk - Digital Love|"
+        },
+        {
+            "name": "Daft Punk - Harder, Better, Faster, Stronger",
+            "category": ["Daft Punk - Discovery"],
+            "region": "Daft Punk - Discovery",
+            "requires": "|Daft Punk - Harder, Better, Faster, Stronger|"
+        },
+        {
+            "name": "Daft Punk - Crescendolls",
+            "category": ["Daft Punk - Discovery"],
+            "region": "Daft Punk - Discovery",
+            "requires": "|Daft Punk - Crescendolls|"
+        },
+        {
+            "name": "Daft Punk - Nightvision",
+            "category": ["Daft Punk - Discovery"],
+            "region": "Daft Punk - Discovery",
+            "requires": "|Daft Punk - Nightvision|"
+        },
+        {
+            "name": "Daft Punk - Superheroes",
+            "category": ["Daft Punk - Discovery"],
+            "region": "Daft Punk - Discovery",
+            "requires": "|Daft Punk - Superheroes|"
+        },
+        {
+            "name": "Daft Punk - High Life",
+            "category": ["Daft Punk - Discovery"],
+            "region": "Daft Punk - Discovery",
+            "requires": "|Daft Punk - High Life|"
+        },
+        {
+            "name": "Daft Punk - Something About Us",
+            "category": ["Daft Punk - Discovery"],
+            "region": "Daft Punk - Discovery",
+            "requires": "|Daft Punk - Something About Us|"
+        },
+        {
+            "name": "Daft Punk - Voyager",
+            "category": ["Daft Punk - Discovery"],
+            "region": "Daft Punk - Discovery",
+            "requires": "|Daft Punk - Voyager|"
+        },
+        {
+            "name": "Daft Punk - Veridis Quo",
+            "category": ["Daft Punk - Discovery"],
+            "region": "Daft Punk - Discovery",
+            "requires": "|Daft Punk - Veridis Quo|"
+        },
+        {
+            "name": "Daft Punk - Short Circuit",
+            "category": ["Daft Punk - Discovery"],
+            "region": "Daft Punk - Discovery",
+            "requires": "|Daft Punk - Short Circuit|"
+        },
+        {
+            "name": "Daft Punk feat. Todd Edwards - Face to Face",
+            "category": ["Daft Punk - Discovery"],
+            "region": "Daft Punk - Discovery",
+            "requires": "|Daft Punk feat. Todd Edwards - Face to Face|"
+        },
+        {
+            "name": "Daft Punk feat. Romanthony - Too Long",
+            "category": ["Daft Punk - Discovery"],
+            "region": "Daft Punk - Discovery",
+            "requires": "|Daft Punk feat. Romanthony - Too Long|"
+        },
+        {
+            "name": "Album Complete: Daft Punk - Discovery",
+            "category": ["Album Completion"],
+            "region": "Daft Punk - Discovery",
+            "requires": "|@Daft Punk - Discovery:100%|"
+        },
+        {
+            "name": "Daft Punk - Ouverture",
+            "category": ["Daft Punk - Daft Club"],
+            "region": "Daft Punk - Daft Club",
+            "requires": "|Daft Punk - Ouverture|"
+        },
+        {
+            "name": "Daft Punk - Aerodynamic (Daft Punk Remix)",
+            "category": ["Daft Punk - Daft Club"],
+            "region": "Daft Punk - Daft Club",
+            "requires": "|Daft Punk - Aerodynamic (Daft Punk Remix)|"
+        },
+        {
+            "name": "Daft Punk - Harder, Better, Faster, Stronger (The Neptunes Remix)",
+            "category": ["Daft Punk - Daft Club"],
+            "region": "Daft Punk - Daft Club",
+            "requires": "|Daft Punk - Harder, Better, Faster, Stronger (The Neptunes Remix)|"
+        },
+        {
+            "name": "Daft Punk - Face to Face (Cosmo VItelli Remix)",
+            "category": ["Daft Punk - Daft Club"],
+            "region": "Daft Punk - Daft Club",
+            "requires": "|Daft Punk - Face to Face (Cosmo VItelli Remix)|"
+        },
+        {
+            "name": "Daft Punk - Phoenix (Basement Jaxx Remix)",
+            "category": ["Daft Punk - Daft Club"],
+            "region": "Daft Punk - Daft Club",
+            "requires": "|Daft Punk - Phoenix (Basement Jaxx Remix)|"
+        },
+        {
+            "name": "Daft Punk - Digital Love (Boris Dlugosh Remix)",
+            "category": ["Daft Punk - Daft Club"],
+            "region": "Daft Punk - Daft Club",
+            "requires": "|Daft Punk - Digital Love (Boris Dlugosh Remix)|"
+        },
+        {
+            "name": "Daft Punk - Harder, Better, Faster, Stronger (Jess & Crabbe Mix)",
+            "category": ["Daft Punk - Daft Club"],
+            "region": "Daft Punk - Daft Club",
+            "requires": "|Daft Punk - Harder, Better, Faster, Stronger (Jess & Crabbe Mix)|"
+        },
+        {
+            "name": "Daft Punk - Face to Face (Demon Remix)",
+            "category": ["Daft Punk - Daft Club"],
+            "region": "Daft Punk - Daft Club",
+            "requires": "|Daft Punk - Face to Face (Demon Remix)|"
+        },
+        {
+            "name": "Daft Punk - Crescendolls (Laidback Remix)",
+            "category": ["Daft Punk - Daft Club"],
+            "region": "Daft Punk - Daft Club",
+            "requires": "|Daft Punk - Crescendolls (Laidback Remix)|"
+        },
+        {
+            "name": "Daft Punk - Aerodynamic (Slum Village Remix)",
+            "category": ["Daft Punk - Daft Club"],
+            "region": "Daft Punk - Daft Club",
+            "requires": "|Daft Punk - Aerodynamic (Slum Village Remix)|"
+        },
+        {
+            "name": "Daft Punk - Too Long (Gonzales Version)",
+            "category": ["Daft Punk - Daft Club"],
+            "region": "Daft Punk - Daft Club",
+            "requires": "|Daft Punk - Too Long (Gonzales Version)|"
+        },
+        {
+            "name": "Daft Punk - Aerodynamite",
+            "category": ["Daft Punk - Daft Club"],
+            "region": "Daft Punk - Daft Club",
+            "requires": "|Daft Punk - Aerodynamite|"
+        },
+        {
+            "name": "Daft Punk - One More Time (Romanthony's Unplugged)",
+            "category": ["Daft Punk - Daft Club"],
+            "region": "Daft Punk - Daft Club",
+            "requires": "|Daft Punk - One More Time (Romanthony's Unplugged)|"
+        },
+        {
+            "name": "Daft Punk - Something About Us (Love Theme from Interstella 5555)",
+            "category": ["Daft Punk - Daft Club"],
+            "region": "Daft Punk - Daft Club",
+            "requires": "|Daft Punk - Something About Us (Love Theme from Interstella 5555)|"
+        },
+        {
+            "name": "Album Complete: Daft Punk - Daft Club",
+            "category": ["Album Completion"],
+            "region": "Daft Punk - Daft Club",
+            "requires": "|@Daft Punk - Daft Club:100%|"
+        },
+        {
+            "name": "Daft Punk - Human After All",
+            "category": ["Daft Punk - Human After All"],
+            "region": "Daft Punk - Human After All",
+            "requires": "|Daft Punk - Human After All|"
+        },
+        {
+            "name": "Daft Punk - The Prime Time of Your Life",
+            "category": ["Daft Punk - Human After All"],
+            "region": "Daft Punk - Human After All",
+            "requires": "|Daft Punk - The Prime Time of Your Life|"
+        },
+        {
+            "name": "Daft Punk - Robot Rock",
+            "category": ["Daft Punk - Human After All"],
+            "region": "Daft Punk - Human After All",
+            "requires": "|Daft Punk - Robot Rock|"
+        },
+        {
+            "name": "Daft Punk - Steam Machine",
+            "category": ["Daft Punk - Human After All"],
+            "region": "Daft Punk - Human After All",
+            "requires": "|Daft Punk - Steam Machine|"
+        },
+        {
+            "name": "Daft Punk - Make Love",
+            "category": ["Daft Punk - Human After All"],
+            "region": "Daft Punk - Human After All",
+            "requires": "|Daft Punk - Make Love|"
+        },
+        {
+            "name": "Daft Punk - The Brainwasher",
+            "category": ["Daft Punk - Human After All"],
+            "region": "Daft Punk - Human After All",
+            "requires": "|Daft Punk - The Brainwasher|"
+        },
+        {
+            "name": "Daft Punk - On/Off",
+            "category": ["Daft Punk - Human After All"],
+            "region": "Daft Punk - Human After All",
+            "requires": "|Daft Punk - On/Off|"
+        },
+        {
+            "name": "Daft Punk - Television Rules the Nation",
+            "category": ["Daft Punk - Human After All"],
+            "region": "Daft Punk - Human After All",
+            "requires": "|Daft Punk - Television Rules the Nation|"
+        },
+        {
+            "name": "Daft Punk - Technologic",
+            "category": ["Daft Punk - Human After All"],
+            "region": "Daft Punk - Human After All",
+            "requires": "|Daft Punk - Technologic|"
+        },
+        {
+            "name": "Daft Punk - Emotion",
+            "category": ["Daft Punk - Human After All"],
+            "region": "Daft Punk - Human After All",
+            "requires": "|Daft Punk - Emotion|"
+        },
+        {
+            "name": "Album Complete: Daft Punk - Human After All",
+            "category": ["Album Completion"],
+            "region": "Daft Punk - Human After All",
+            "requires": "|@Daft Punk - Human After All:100%|"
+        },
+        {
+            "name": "Katy Perry - Teenage Dream",
+            "category": ["Katy Perry - Teenage Dream"],
+            "region": "Katy Perry - Teenage Dream",
+            "requires": "|Katy Perry - Teenage Dream|"
+        },
+        {
+            "name": "Katy Perry - Last Friday Night (T.G.I.F.)",
+            "category": ["Katy Perry - Teenage Dream"],
+            "region": "Katy Perry - Teenage Dream",
+            "requires": "|Katy Perry - Last Friday Night (T.G.I.F.)|"
+        },
+        {
+            "name": "Katy Perry feat. Snoop Dogg - California Gurls",
+            "category": ["Katy Perry - Teenage Dream"],
+            "region": "Katy Perry - Teenage Dream",
+            "requires": "|Katy Perry feat. Snoop Dogg - California Gurls|"
+        },
+        {
+            "name": "Katy Perry - Firework",
+            "category": ["Katy Perry - Teenage Dream"],
+            "region": "Katy Perry - Teenage Dream",
+            "requires": "|Katy Perry - Firework|"
+        },
+        {
+            "name": "Katy Perry - Peacock",
+            "category": ["Katy Perry - Teenage Dream"],
+            "region": "Katy Perry - Teenage Dream",
+            "requires": "|Katy Perry - Peacock|"
+        },
+        {
+            "name": "Katy Perry - Circle the Drain",
+            "category": ["Katy Perry - Teenage Dream"],
+            "region": "Katy Perry - Teenage Dream",
+            "requires": "|Katy Perry - Circle the Drain|"
+        },
+        {
+            "name": "Katy Perry - The One That Got Away",
+            "category": ["Katy Perry - Teenage Dream"],
+            "region": "Katy Perry - Teenage Dream",
+            "requires": "|Katy Perry - The One That Got Away|"
+        },
+        {
+            "name": "Katy Perry - E.T.",
+            "category": ["Katy Perry - Teenage Dream"],
+            "region": "Katy Perry - Teenage Dream",
+            "requires": "|Katy Perry - E.T.|"
+        },
+        {
+            "name": "Katy Perry - Who Am I Living For?",
+            "category": ["Katy Perry - Teenage Dream"],
+            "region": "Katy Perry - Teenage Dream",
+            "requires": "|Katy Perry - Who Am I Living For?|"
+        },
+        {
+            "name": "Katy Perry - Pearl",
+            "category": ["Katy Perry - Teenage Dream"],
+            "region": "Katy Perry - Teenage Dream",
+            "requires": "|Katy Perry - Pearl|"
+        },
+        {
+            "name": "Katy Perry - Hummingbird Heartbeat",
+            "category": ["Katy Perry - Teenage Dream"],
+            "region": "Katy Perry - Teenage Dream",
+            "requires": "|Katy Perry - Hummingbird Heartbeat|"
+        },
+        {
+            "name": "Katy Perry - Not Like the Movies",
+            "category": ["Katy Perry - Teenage Dream"],
+            "region": "Katy Perry - Teenage Dream",
+            "requires": "|Katy Perry - Not Like the Movies|"
+        },
+        {
+            "name": "Album Complete: Katy Perry - Teenage Dream",
+            "category": ["Album Completion"],
+            "region": "Katy Perry - Teenage Dream",
+            "requires": "|@Katy Perry - Teenage Dream:100%|"
+        },
+        {
+            "name": "Katy Perry - Roar",
+            "category": ["Katy Perry - Prism"],
+            "region": "Katy Perry - Prism",
+            "requires": "|Katy Perry - Roar|"
+        },
+        {
+            "name": "Katy Perry - Legendary Lovers",
+            "category": ["Katy Perry - Prism"],
+            "region": "Katy Perry - Prism",
+            "requires": "|Katy Perry - Legendary Lovers|"
+        },
+        {
+            "name": "Katy Perry - Birthday",
+            "category": ["Katy Perry - Prism"],
+            "region": "Katy Perry - Prism",
+            "requires": "|Katy Perry - Birthday|"
+        },
+        {
+            "name": "Katy Perry - Walking on Air",
+            "category": ["Katy Perry - Prism"],
+            "region": "Katy Perry - Prism",
+            "requires": "|Katy Perry - Walking on Air|"
+        },
+        {
+            "name": "Katy Perry - Unconditionally",
+            "category": ["Katy Perry - Prism"],
+            "region": "Katy Perry - Prism",
+            "requires": "|Katy Perry - Unconditionally|"
+        },
+        {
+            "name": "Katy Perry - feat. Juicy J - Dark Horse",
+            "category": ["Katy Perry - Prism"],
+            "region": "Katy Perry - Prism",
+            "requires": "|Katy Perry feat. Juicy J - Dark Horse|"
+        },
+        {
+            "name": "Katy Perry - This Is How We Do",
+            "category": ["Katy Perry - Prism"],
+            "region": "Katy Perry - Prism",
+            "requires": "|Katy Perry - This Is How We Do|"
+        },
+        {
+            "name": "Katy Perry - International Smile",
+            "category": ["Katy Perry - Prism"],
+            "region": "Katy Perry - Prism",
+            "requires": "|Katy Perry - International Smile|"
+        },
+        {
+            "name": "Katy Perry - Ghost",
+            "category": ["Katy Perry - Prism"],
+            "region": "Katy Perry - Prism",
+            "requires": "|Katy Perry - Ghost|"
+        },
+        {
+            "name": "Katy Perry - Love Me",
+            "category": ["Katy Perry - Prism"],
+            "region": "Katy Perry - Prism",
+            "requires": "|Katy Perry - Love Me|"
+        },
+        {
+            "name": "Katy Perry - This Moment",
+            "category": ["Katy Perry - Prism"],
+            "region": "Katy Perry - Prism",
+            "requires": "|Katy Perry - This Moment|"
+        },
+        {
+            "name": "Katy Perry - Double Rainbow",
+            "category": ["Katy Perry - Prism"],
+            "region": "Katy Perry - Prism",
+            "requires": "|Katy Perry - Double Rainbow|"
+        },
+        {
+            "name": "Katy Perry - By the Grace of God",
+            "category": ["Katy Perry - Prism"],
+            "region": "Katy Perry - Prism",
+            "requires": "|Katy Perry - By the Grace of God|"
+        },
+        {
+            "name": "Album Complete: Katy Perry - Prism",
+            "category": ["Album Completion"],
+            "region": "Katy Perry - Prism",
+            "requires": "|@Katy Perry - Prism:100%|"
+        },
+        {
+            "name": "Michael Jackson - Wanna Be Startin' Somethin'",
+            "category": ["Michael Jackson - Thriller"],
+            "region": "Michael Jackson - Thriller",
+            "requires": "|Michael Jackson - Wanna Be Startin' Somethin'|"
+        },
+        {
+            "name": "Michael Jackson - Baby Be Mine",
+            "category": ["Michael Jackson - Thriller"],
+            "region": "Michael Jackson - Thriller",
+            "requires": "|Michael Jackson - Baby Be Mine|"
+        },
+        {
+            "name": "Michael Jackson, Paul McCartney - The Girl Is Mine",
+            "category": ["Michael Jackson - Thriller"],
+            "region": "Michael Jackson - Thriller",
+            "requires": "|Michael Jackson, Paul McCartney - The Girl Is Mine|"
+        },
+        {
+            "name": "Michael Jackson - Thriller",
+            "category": ["Michael Jackson - Thriller"],
+            "region": "Michael Jackson - Thriller",
+            "requires": "|Michael Jackson - Thriller|"
+        },
+        {
+            "name": "Michael Jackson - Beat It",
+            "category": ["Michael Jackson - Thriller"],
+            "region": "Michael Jackson - Thriller",
+            "requires": "|Michael Jackson - Beat It|"
+        },
+        {
+            "name": "Michael Jackson - Billie Jean",
+            "category": ["Michael Jackson - Thriller"],
+            "region": "Michael Jackson - Thriller",
+            "requires": "|Michael Jackson - Billie Jean|"
+        },
+        {
+            "name": "Michael Jackson - Human Nature",
+            "category": ["Michael Jackson - Thriller"],
+            "region": "Michael Jackson - Thriller",
+            "requires": "|Michael Jackson - Human Nature|"
+        },
+        {
+            "name": "Michael Jackson - P.Y.T. (Pretty Young Thing)",
+            "category": ["Michael Jackson - Thriller"],
+            "region": "Michael Jackson - Thriller",
+            "requires": "|Michael Jackson - P.Y.T. (Pretty Young Thing)|"
+        },
+        {
+            "name": "Michael Jackson - The Lady In My Life",
+            "category": ["Michael Jackson - Thriller"],
+            "region": "Michael Jackson - Thriller",
+            "requires": "|Michael Jackson - The Lady In My Life|"
+        },
+        {
+            "name": "Album Complete: Michael Jackson - Thriller",
+            "category": ["Album Completion"],
+            "region": "Michael Jackson - Thriller",
+            "requires": "|@Michael Jackson - Thriller:100%|"
+        },
+        {
+            "name": "MiliSen feat. Hibiki Koto - Sound of Spring",
+            "category": ["Singles"],
+            "region": "Singles",
+            "requires": "|MiliSen feat. Hibiki Koto - Sound of Spring|"
+        },
+        {
+            "name": "MiliSen feat. Hatsune Miku - Villainess in Lipstick",
+            "category": ["Singles"],
+            "region": "Singles",
+            "requires": "|MiliSen feat. Hatsune Miku - Villainess in Lipstick|"
+        },
+        {
+            "name": "MiliSen feat. Kasane Teto - Fever Dream",
+            "category": ["Singles"],
+            "region": "Singles",
+            "requires": "|MiliSen feat. Kasane Teto - Fever Dream|"
+        },
+        {
+            "name": "MiliSen feat. Eleanor Forte - Tale of the Snow Queen",
+            "category": ["Singles"],
+            "region": "Singles",
+            "requires": "|MiliSen feat. Eleanor Forte - Tale of the Snow Queen|"
+        },
+        {
+            "name": "MiliSen feat. Kasane Teto - In This Beautiful World",
+            "category": ["Singles"],
+            "region": "Singles",
+            "requires": "|MiliSen feat. Kasane Teto - In This Beautiful World|"
+        },
+        {
+            "name": "MiliSen feat. Kasane Teto - Pastel Pace",
+            "category": ["Singles"],
+            "region": "Singles",
+            "requires": "|MiliSen feat. Kasane Teto - Pastel Pace|"
+        },
+        {
+            "name": "Olly Murs - Army of Two",
+            "category": ["Olly Murs - Right Place Right Time"],
+            "region": "Olly Murs - Right Place Right Time",
+            "requires": "|Olly Murs - Army of Two|"
+        },
+        {
+            "name": "Olly Murs feat. Flo Rida - Troublemaker",
+            "category": ["Olly Murs - Right Place Right Time"],
+            "region": "Olly Murs - Right Place Right Time",
+            "requires": "|Olly Murs feat. Flo Rida - Troublemaker|"
+        },
+        {
+            "name": "Olly Murs - Loud & Clear",
+            "category": ["Olly Murs - Right Place Right Time"],
+            "region": "Olly Murs - Right Place Right Time",
+            "requires": "|Olly Murs - Loud & Clear|"
+        },
+        {
+            "name": "Olly Murs - Dear Darlin'",
+            "category": ["Olly Murs - Right Place Right Time"],
+            "region": "Olly Murs - Right Place Right Time",
+            "requires": "|Olly Murs - Dear Darlin'|"
+        },
+        {
+            "name": "Olly Murs - Right Place Right Time",
+            "category": ["Olly Murs - Right Place Right Time"],
+            "region": "Olly Murs - Right Place Right Time",
+            "requires": "|Olly Murs - Right Place Right Time|"
+        },
+        {
+            "name": "Olly Murs - Hand on Heart",
+            "category": ["Olly Murs - Right Place Right Time"],
+            "region": "Olly Murs - Right Place Right Time",
+            "requires": "|Olly Murs - Hand on Heart|"
+        },
+        {
+            "name": "Olly Murs - Hey You Beautiful",
+            "category": ["Olly Murs - Right Place Right Time"],
+            "region": "Olly Murs - Right Place Right Time",
+            "requires": "|Olly Murs - Hey You Beautiful|"
+        },
+        {
+            "name": "Olly Murs - Head to Toe",
+            "category": ["Olly Murs - Right Place Right Time"],
+            "region": "Olly Murs - Right Place Right Time",
+            "requires": "|Olly Murs - Head to Toe|"
+        },
+        {
+            "name": "Olly Murs - Personal",
+            "category": ["Olly Murs - Right Place Right Time"],
+            "region": "Olly Murs - Right Place Right Time",
+            "requires": "|Olly Murs - Personal|"
+        },
+        {
+            "name": "Olly Murs - What a Buzz",
+            "category": ["Olly Murs - Right Place Right Time"],
+            "region": "Olly Murs - Right Place Right Time",
+            "requires": "|Olly Murs - What a Buzz|"
+        },
+        {
+            "name": "Olly Murs - Cry Your Heart Out",
+            "category": ["Olly Murs - Right Place Right Time"],
+            "region": "Olly Murs - Right Place Right Time",
+            "requires": "|Olly Murs - Cry Your Heart Out|"
+        },
+        {
+            "name": "Olly Murs - One of These Days",
+            "category": ["Olly Murs - Right Place Right Time"],
+            "region": "Olly Murs - Right Place Right Time",
+            "requires": "|Olly Murs - One of These Days|"
+        },
+        {
+            "name": "Album Complete: Olly Murs - Right Place Right Time",
+            "category": ["Album Completion"],
+            "region": "Olly Murs - Right Place Right Time",
+            "requires": "|@Olly Murs - Right Place Right Time:100%|"
+        },
+        {
+            "name": "Robbie Williams - How Peculiar",
+            "category": ["Robbie Williams - Escapology"],
+            "region": "Robbie Williams - Escapology",
+            "requires": "|Robbie Williams - How Peculiar|"
+        },
+        {
+            "name": "Robbie Williams - Feel",
+            "category": ["Robbie Williams - Escapology"],
+            "region": "Robbie Williams - Escapology",
+            "requires": "|Robbie Williams - Feel|"
+        },
+        {
+            "name": "Robbie Williams - Something Beautiful",
+            "category": ["Robbie Williams - Escapology"],
+            "region": "Robbie Williams - Escapology",
+            "requires": "|Robbie Williams - Something Beautiful|"
+        },
+        {
+            "name": "Robbie Williams - Monsoon",
+            "category": ["Robbie Williams - Escapology"],
+            "region": "Robbie Williams - Escapology",
+            "requires": "|Robbie Williams - Monsoon|"
+        },
+        {
+            "name": "Robbie Williams - Sexed Up",
+            "category": ["Robbie Williams - Escapology"],
+            "region": "Robbie Williams - Escapology",
+            "requires": "|Robbie Williams - Sexed Up|"
+        },
+        {
+            "name": "Robbie Williams - Love Somebody",
+            "category": ["Robbie Williams - Escapology"],
+            "region": "Robbie Williams - Escapology",
+            "requires": "|Robbie Williams - Love Somebody|"
+        },
+        {
+            "name": "Robbie Williams - Revolution",
+            "category": ["Robbie Williams - Escapology"],
+            "region": "Robbie Williams - Escapology",
+            "requires": "|Robbie Williams - Revolution|"
+        },
+        {
+            "name": "Robbie Williams - Handsome Man",
+            "category": ["Robbie Williams - Escapology"],
+            "region": "Robbie Williams - Escapology",
+            "requires": "|Robbie Williams - Handsome Man|"
+        },
+        {
+            "name": "Robbie Williams - Come Undone",
+            "category": ["Robbie Williams - Escapology"],
+            "region": "Robbie Williams - Escapology",
+            "requires": "|Robbie Williams - Come Undone|"
+        },
+        {
+            "name": "Robbie Williams - Me And My Monkey",
+            "category": ["Robbie Williams - Escapology"],
+            "region": "Robbie Williams - Escapology",
+            "requires": "|Robbie Williams - Me And My Monkey|"
+        },
+        {
+            "name": "Robbie Williams - Song 3",
+            "category": ["Robbie Williams - Escapology"],
+            "region": "Robbie Williams - Escapology",
+            "requires": "|Robbie Williams - Song 3|"
+        },
+        {
+            "name": "Robbie Williams - Hot Fudge",
+            "category": ["Robbie Williams - Escapology"],
+            "region": "Robbie Williams - Escapology",
+            "requires": "|Robbie Williams - Hot Fudge|"
+        },
+        {
+            "name": "Robbie Williams - Cursed",
+            "category": ["Robbie Williams - Escapology"],
+            "region": "Robbie Williams - Escapology",
+            "requires": "|Robbie Williams - Cursed|"
+        },
+        {
+            "name": "Robbie Williams - Nan's Song",
+            "category": ["Robbie Williams - Escapology"],
+            "region": "Robbie Williams - Escapology",
+            "requires": "|Robbie Williams - Nan's Song|"
+        },
+        {
+            "name": "Robbie Williams - How Peculiar (Reprise)",
+            "category": ["Robbie Williams - Escapology"],
+            "region": "Robbie Williams - Escapology",
+            "requires": "|Robbie Williams - How Peculiar (Reprise)|"
+        },
+        {
+            "name": "Robbie Williams - I Tried Love",
+            "category": ["Robbie Williams - Escapology"],
+            "region": "Robbie Williams - Escapology",
+            "requires": "|Robbie Williams - I Tried Love|"
+        },
+        {
+            "name": "Album Complete: Robbie Williams - Escapology",
+            "category": ["Album Completion"],
+            "region": "Robbie Williams - Escapology",
+            "requires": "|@Robbie Williams - Escapology:100%|"
+        },
+        {
+            "name": "The Weeknd - Alone Again",
+            "category": ["The Weeknd - After Hours"],
+            "region": "The Weeknd - After Hours",
+            "requires": "|The Weeknd - Alone Again|"
+        },
+        {
+            "name": "The Weeknd - Too Late",
+            "category": ["The Weeknd - After Hours"],
+            "region": "The Weeknd - After Hours",
+            "requires": "|The Weeknd - Too Late|"
+        },
+        {
+            "name": "The Weeknd - Hardest to Love",
+            "category": ["The Weeknd - After Hours"],
+            "region": "The Weeknd - After Hours",
+            "requires": "|The Weeknd - Hardest to Love|"
+        },
+        {
+            "name": "The Weeknd - Scared to Live",
+            "category": ["The Weeknd - After Hours"],
+            "region": "The Weeknd - After Hours",
+            "requires": "|The Weeknd - Scared to Live|"
+        },
+        {
+            "name": "The Weeknd - Snowchild",
+            "category": ["The Weeknd - After Hours"],
+            "region": "The Weeknd - After Hours",
+            "requires": "|The Weeknd - Snowchild|"
+        },
+        {
+            "name": "The Weeknd - Escape From LA",
+            "category": ["The Weeknd - After Hours"],
+            "region": "The Weeknd - After Hours",
+            "requires": "|The Weeknd - Escape From LA|"
+        },
+        {
+            "name": "The Weeknd - Heartless",
+            "category": ["The Weeknd - After Hours"],
+            "region": "The Weeknd - After Hours",
+            "requires": "|The Weeknd - Heartless|"
+        },
+        {
+            "name": "The Weeknd - Faith",
+            "category": ["The Weeknd - After Hours"],
+            "region": "The Weeknd - After Hours",
+            "requires": "|The Weeknd - Faith|"
+        },
+        {
+            "name": "The Weeknd - Blinding Lights",
+            "category": ["The Weeknd - After Hours"],
+            "region": "The Weeknd - After Hours",
+            "requires": "|The Weeknd - Blinding Lights|"
+        },
+        {
+            "name": "The Weeknd - In Your Eyes",
+            "category": ["The Weeknd - After Hours"],
+            "region": "The Weeknd - After Hours",
+            "requires": "|The Weeknd - In Your Eyes|"
+        },
+        {
+            "name": "The Weeknd - Save Your Tears",
+            "category": ["The Weeknd - After Hours"],
+            "region": "The Weeknd - After Hours",
+            "requires": "|The Weeknd - Save Your Tears|"
+        },
+        {
+            "name": "The Weeknd - Repeat After Me (Interlude)",
+            "category": ["The Weeknd - After Hours"],
+            "region": "The Weeknd - After Hours",
+            "requires": "|The Weeknd - Repeat After Me (Interlude)|"
+        },
+        {
+            "name": "The Weeknd - After Hours",
+            "category": ["The Weeknd - After Hours"],
+            "region": "The Weeknd - After Hours",
+            "requires": "|The Weeknd - After Hours|"
+        },
+        {
+            "name": "The Weeknd - Until I Bleed Out",
+            "category": ["The Weeknd - After Hours"],
+            "region": "The Weeknd - After Hours",
+            "requires": "|The Weeknd - Until I Bleed Out|"
+        },
+        {
+            "name": "Album Complete: The Weeknd - After Hours",
+            "category": ["Album Completion"],
+            "region": "The Weeknd - After Hours",
+            "requires": "|@The Weeknd - After Hours:100%|"
+        },
+        {
+            "name": "TWICE - TAKEDOWN (JEONGYEON, JIHYO, CHAEYOUNG)",
+            "category": ["Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)"],
+            "region": "Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)",
+            "requires": "|TWICE - TAKEDOWN (JEONGYEON, JIHYO, CHAEYOUNG)|"
+        },
+        {
+            "name": "HUNTR/X - How It's Done",
+            "category": ["Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)"],
+            "region": "Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)",
+            "requires": "|HUNTR/X - How It's Done|"
+        },
+        {
+            "name": "Saja Boys - Soda Pop",
+            "category": ["Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)"],
+            "region": "Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)",
+            "requires": "|Saja Boys - Soda Pop|"
+        },
+        {
+            "name": "HUNTR/X - Golden",
+            "category": ["Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)"],
+            "region": "Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)",
+            "requires": "|HUNTR/X - Golden|"
+        },
+        {
+            "name": "TWICE - Strategy",
+            "category": ["Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)"],
+            "region": "Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)",
+            "requires": "|TWICE - Strategy|"
+        },
+        {
+            "name": "HUNTR/X - Takedown",
+            "category": ["Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)"],
+            "region": "Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)",
+            "requires": "|HUNTR/X - Takedown|"
+        },
+        {
+            "name": "Saja Boys - Your Idol",
+            "category": ["Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)"],
+            "region": "Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)",
+            "requires": "|Saja Boys - Your Idol|"
+        },
+        {
+            "name": "Rumi, Jinu - Free",
+            "category": ["Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)"],
+            "region": "Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)",
+            "requires": "|Rumi, Jinu - Free|"
+        },
+        {
+            "name": "HUNTR/X - What It Sounds Like",
+            "category": ["Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)"],
+            "region": "Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)",
+            "requires": "|HUNTR/X - What It Sounds Like|"
+        },
+        {
+            "name": "MeloMance - Love, Maybe",
+            "category": ["Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)"],
+            "region": "Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)",
+            "requires": "|MeloMance - Love, Maybe|"
+        },
+        {
+            "name": "Jokers - Path",
+            "category": ["Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)"],
+            "region": "Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)",
+            "requires": "|Jokers - Path|"
+        },
+        {
+            "name": "Marcelo Zarvos - Score Suite",
+            "category": ["Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)"],
+            "region": "Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)",
+            "requires": "|Marcelo Zarvos - Score Suite|"
+        },
+        {
+            "name": "Album Complete: Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)",
+            "category": ["Album Completion"],
+            "region": "Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film)",
+            "requires": "|@Various Artists - KPop Demon Hunters (Soundtrack From the Netflix Film):100%|"
+        },
+        {
+            "name": "vimae - PICKUPTHEPHONE",
+            "category": ["vimae - watercolor"],
+            "region": "vimae - watercolor",
+            "requires": "|vimae - PICKUPTHEPHONE|"
+        },
+        {
+            "name": "vimae - CHASE",
+            "category": ["vimae - watercolor"],
+            "region": "vimae - watercolor",
+            "requires": "|vimae - CHASE|"
+        },
+        {
+            "name": "vimae - fck440",
+            "category": ["vimae - watercolor"],
+            "region": "vimae - watercolor",
+            "requires": "|vimae - fck440|"
+        },
+        {
+            "name": "vimae - ily every way",
+            "category": ["vimae - watercolor"],
+            "region": "vimae - watercolor",
+            "requires": "|vimae - ily every way|"
+        },
+        {
+            "name": "Album Complete: vimae - watercolor",
+            "category": ["Album Completion"],
+            "region": "vimae - watercolor",
+            "requires": "|@vimae - watercolor:100%|"
+        },
+        {
+            "name": "vimae - deserialize",
+            "category": ["vimae - nightlight"],
+            "region": "vimae - nightlight",
+            "requires": "|vimae - deserialize|"
+        },
+        {
+            "name": "vimae - token",
+            "category": ["vimae - nightlight"],
+            "region": "vimae - nightlight",
+            "requires": "|vimae - token|"
+        },
+        {
+            "name": "vimae - find it",
+            "category": ["vimae - nightlight"],
+            "region": "vimae - nightlight",
+            "requires": "|vimae - find it|"
+        },
+        {
+            "name": "vimae - four more years",
+            "category": ["vimae - nightlight"],
+            "region": "vimae - nightlight",
+            "requires": "|vimae - four more years|"
+        },
+        {
+            "name": "vimae - cloud",
+            "category": ["vimae - nightlight"],
+            "region": "vimae - nightlight",
+            "requires": "|vimae - cloud|"
+        },
+        {
+            "name": "vimae - partially",
+            "category": ["vimae - nightlight"],
+            "region": "vimae - nightlight",
+            "requires": "|vimae - partially|"
+        },
+        {
+            "name": "vimae - back home (album version)",
+            "category": ["vimae - nightlight"],
+            "region": "vimae - nightlight",
+            "requires": "|vimae - back home (album version)|"
+        },
+        {
+            "name": "vimae - interrupt",
+            "category": ["vimae - nightlight"],
+            "region": "vimae - nightlight",
+            "requires": "|vimae - interrupt|"
+        },
+        {
+            "name": "Album Complete: vimae - nightlight",
+            "category": ["Album Completion"],
+            "region": "vimae - nightlight",
+            "requires": "|@vimae - nightlight:100%|"
+        },
+        {
+            "name": "WALK THE MOON - Different Colors",
+            "category": ["WALK THE MOON - Talking Is Hard (Expanded Edition)"],
+            "region": "WALK THE MOON - Talking Is Hard (Expanded Edition)",
+            "requires": "|WALK THE MOON - Different Colors|"
+        },
+        {
+            "name": "WALK THE MOON - Sidekick",
+            "category": ["WALK THE MOON - Talking Is Hard (Expanded Edition)"],
+            "region": "WALK THE MOON - Talking Is Hard (Expanded Edition)",
+            "requires": "|WALK THE MOON - Sidekick|"
+        },
+        {
+            "name": "WALK THE MOON - Shut Up and Dance",
+            "category": ["WALK THE MOON - Talking Is Hard (Expanded Edition)"],
+            "region": "WALK THE MOON - Talking Is Hard (Expanded Edition)",
+            "requires": "|WALK THE MOON - Shut Up and Dance|"
+        },
+        {
+            "name": "WALK THE MOON - Up 2 U",
+            "category": ["WALK THE MOON - Talking Is Hard (Expanded Edition)"],
+            "region": "WALK THE MOON - Talking Is Hard (Expanded Edition)",
+            "requires": "|WALK THE MOON - Up 2 U|"
+        },
+        {
+            "name": "WALK THE MOON - Avalanche",
+            "category": ["WALK THE MOON - Talking Is Hard (Expanded Edition)"],
+            "region": "WALK THE MOON - Talking Is Hard (Expanded Edition)",
+            "requires": "|WALK THE MOON - Avalanche|"
+        },
+        {
+            "name": "WALK THE MOON - Portugal",
+            "category": ["WALK THE MOON - Talking Is Hard (Expanded Edition)"],
+            "region": "WALK THE MOON - Talking Is Hard (Expanded Edition)",
+            "requires": "|WALK THE MOON - Portugal|"
+        },
+        {
+            "name": "WALK THE MOON - Down In the Dumps",
+            "category": ["WALK THE MOON - Talking Is Hard (Expanded Edition)"],
+            "region": "WALK THE MOON - Talking Is Hard (Expanded Edition)",
+            "requires": "|WALK THE MOON - Down In the Dumps|"
+        },
+        {
+            "name": "WALK THE MOON - Work This Body",
+            "category": ["WALK THE MOON - Talking Is Hard (Expanded Edition)"],
+            "region": "WALK THE MOON - Talking Is Hard (Expanded Edition)",
+            "requires": "|WALK THE MOON - Work This Body|"
+        },
+        {
+            "name": "WALK THE MOON - Spend Your $$$",
+            "category": ["WALK THE MOON - Talking Is Hard (Expanded Edition)"],
+            "region": "WALK THE MOON - Talking Is Hard (Expanded Edition)",
+            "requires": "|WALK THE MOON - Spend Your $$$|"
+        },
+        {
+            "name": "WALK THE MOON - We Are the Kids",
+            "category": ["WALK THE MOON - Talking Is Hard (Expanded Edition)"],
+            "region": "WALK THE MOON - Talking Is Hard (Expanded Edition)",
+            "requires": "|WALK THE MOON - We Are the Kids|"
+        },
+        {
+            "name": "WALK THE MOON - Come Under the Covers",
+            "category": ["WALK THE MOON - Talking Is Hard (Expanded Edition)"],
+            "region": "WALK THE MOON - Talking Is Hard (Expanded Edition)",
+            "requires": "|WALK THE MOON - Come Under the Covers|"
+        },
+        {
+            "name": "WALK THE MOON - Aquaman",
+            "category": ["WALK THE MOON - Talking Is Hard (Expanded Edition)"],
+            "region": "WALK THE MOON - Talking Is Hard (Expanded Edition)",
+            "requires": "|WALK THE MOON - Aquaman|"
+        },
+        {
+            "name": "WALK THE MOON - Boyfriend",
+            "category": ["WALK THE MOON - Talking Is Hard (Expanded Edition)"],
+            "region": "WALK THE MOON - Talking Is Hard (Expanded Edition)",
+            "requires": "|WALK THE MOON - Boyfriend|"
+        },
+        {
+            "name": "WALK THE MOON - This Must Be the Place (Naive Melody) (Live at Sirius XM)",
+            "category": ["WALK THE MOON - Talking Is Hard (Expanded Edition)"],
+            "region": "WALK THE MOON - Talking Is Hard (Expanded Edition)",
+            "requires": "|WALK THE MOON - This Must Be the Place (Naive Melody) (Live at Sirius XM)|"
+        },
+        {
+            "name": "WALK THE MOON - Shut Up and Dance (Live at Sirius XM)",
+            "category": ["WALK THE MOON - Talking Is Hard (Expanded Edition)"],
+            "region": "WALK THE MOON - Talking Is Hard (Expanded Edition)",
+            "requires": "|WALK THE MOON - Shut Up and Dance (Live at Sirius XM)|"
+        },
+        {
+            "name": "Album Complete: WALK THE MOON - Talking Is Hard (Expanded Edition)",
+            "category": ["Album Completion"],
+            "region": "WALK THE MOON - Talking Is Hard (Expanded Edition)",
+            "requires": "|@WALK THE MOON - Talking Is Hard (Expanded Edition):100%|"
+        },
+        {
+            "name": "Wham! - Last Christmas",
+            "category": ["Singles"],
+            "region": "Singles",
+            "requires": "|Wham! - Last Christmas|"
+        },
+        {
+            "name": "Goal Percentage Achieved!",
+            "category": ["Victory"],
+            "region": "Victory",
+            "requires": "|@Songs:75%|",
+            "victory": true
+        }
+    ]
+}
+
